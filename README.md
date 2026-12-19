@@ -67,6 +67,9 @@ To design and simulate a CMOS inverter circuit using Synopsys EDA tools, analyze
 
 ## Results:
 
+<img width="1534" height="586" alt="image" src="https://github.com/user-attachments/assets/9aee4bea-b261-41f9-841e-05837cc9a304" />
+
+
 1.	Successfully designed the CMOS inverter schematic using Cadence EDA tools.
 2.	The simulation results demonstrated the correct logic operation of the inverter, where the output voltage switches between high (Vdd) and low (0V) levels, corresponding to the input voltage transitions.
 
